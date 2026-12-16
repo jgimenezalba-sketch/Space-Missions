@@ -476,6 +476,7 @@ export default function App() {
 
   return (
     <SafeAreaView style={styles.safe}>
+    <Text style={{ color: "white", fontSize: 30, padding: 20 }}>SPACE MISSIONS TEST</Text>
       <StatusBar style="light" />
 
       <View style={styles.app}>
