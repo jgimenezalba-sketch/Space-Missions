@@ -4,8 +4,8 @@ import {
   ImageBackground, StyleSheet, useWindowDimensions, Platform
 } from "react-native";
 import { StatusBar } from "expo-status-bar";
-import { missions } from "./src/data/missions";
-import { theme } from "./src/theme";
+import { missions } from "./missions";
+import { theme } from "./theme";
 
 const dateLabel = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", {
   day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
