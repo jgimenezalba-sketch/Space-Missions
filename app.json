@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Space Missions",
+    "slug": "space-missions",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#080E1B" } },
+    "web": { "bundler": "metro", "name": "Space Missions" }
+  }
+}
