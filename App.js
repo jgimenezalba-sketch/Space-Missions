@@ -314,6 +314,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("All");
   const [loading, setLoading] = useState(true);
+  console.log("SPACE MISSIONS APP STARTED");
   const [error, setError] = useState(null);
 
   const { width } = useWindowDimensions();
